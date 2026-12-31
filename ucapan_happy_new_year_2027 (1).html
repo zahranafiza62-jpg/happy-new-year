@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year, Sayang 🤍</title>
+<style>
+:root{--pink:#f3cbd0;--rose:#c97985;--ink:#5b4145;--cream:#fffaf7}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(145deg,#fffaf7,#f9e8e8);font-family:Georgia,serif;color:var(--ink);display:grid;place-items:center;padding:22px;overflow-x:hidden}
+.card{width:min(100%,520px);min-height:650px;background:rgba(255,255,255,.78);border:1px solid #f1dadd;border-radius:28px;padding:38px 25px;text-align:center;box-shadow:0 18px 55px #9b65721c;position:relative;overflow:hidden}
+.card:before,.card:after{content:"♡";position:absolute;color:#f0c5cc;font-size:100px;opacity:.5}
+.card:before{top:-28px;left:10px}.card:after{bottom:-40px;right:12px}
+.small{letter-spacing:4px;text-transform:uppercase;font:11px Arial,sans-serif;color:#bd8790}
+h1{font-size:clamp(42px,10vw,65px);line-height:1.02;margin:20px 0 8px;color:#684b50}
+.year{font: bold 22px Arial,sans-serif;letter-spacing:8px;color:var(--rose);margin:14px}
+.heart{font-size:30px;color:#d58d98;margin:18px}
+p{font-size:17px;line-height:1.8;max-width:390px;margin:14px auto}
+button{border:0;border-radius:30px;background:#d58d98;color:white;padding:14px 28px;font-size:15px;letter-spacing:1px;cursor:pointer;box-shadow:0 7px 18px #d58d9840}
+button:hover{transform:translateY(-1px)}
+#letter{display:none;animation:fade .8s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.signature{font-style:italic;margin-top:24px;color:#bd7783}
+.footer{font:11px Arial,sans-serif;letter-spacing:2px;color:#bd9a9e;margin-top:32px}
+.spark{position:absolute;color:#e4b3bb;animation:float 4s ease-in-out infinite}
+.s1{top:22%;left:8%}.s2{top:38%;right:8%;animation-delay:1s}.s3{bottom:17%;left:12%;animation-delay:2s}
+@keyframes float{50%{transform:translateY(-12px) rotate(12deg)}}
+</style>
+</head>
+<body>
+<main class="card">
+  <span class="spark s1">✦</span><span class="spark s2">♡</span><span class="spark s3">✧</span>
+  <div id="cover">
+    <div class="small">a little message for you</div>
+    <h1>Happy<br>New Year</h1>
+    <div class="year">2027</div>
+    <div class="heart">♡</div>
+    <p>Ada sesuatu kecil yang ingin aku sampaikan di awal tahun ini...</p>
+    <button onclick="openLetter()">OPEN ME ♡</button>
+  </div>
+  <section id="letter">
+    <div class="small">for my favorite person</div>
+    <h1 style="font-size:44px">Happy New Year,<br>Sayang 🤍</h1>
+    <div class="heart">♡ ✦ ♡</div>
+    <p>Selamat tahun baru 2027, sayang.</p>
+    <p>Terima kasih sudah menjadi bagian dari cerita hidupku. Semoga di tahun yang baru ini, banyak hal baik datang untuk kamu. Semoga kamu selalu diberi kesehatan, kebahagiaan, dan kemudahan dalam setiap langkah.</p>
+    <p>Aku berharap kita bisa terus saling memahami, saling mendukung, dan menciptakan lebih banyak kenangan indah bersama. Kalau nanti ada hari yang berat, semoga kita tetap bisa melewatinya dengan sabar dan saling menguatkan.</p>
+    <p>Semoga tahun ini menjadi tahun yang baik untuk kamu dan untuk kita. Jangan lupa bahagia, ya.</p>
+    <div class="heart">♡</div>
+    <p class="signature">With love, always.</p>
+    <div class="footer">A NEW CHAPTER • 2027</div>
+  </section>
+</main>
+<script>
+function openLetter(){
+ document.getElementById('cover').style.display='none';
+ document.getElementById('letter').style.display='block';
+}
+</script>
+</body>
+</html>
